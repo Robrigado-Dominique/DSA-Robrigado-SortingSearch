@@ -1,0 +1,16 @@
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\bin\Debug\Robrigado_SortingSearch.exe.config
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\bin\Debug\Robrigado_SortingSearch.exe
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\bin\Debug\Robrigado_SortingSearch.pdb
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.csproj.AssemblyReference.cache
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\MainWindow.g.cs
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\App.g.cs
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch_MarkupCompile.cache
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch_MarkupCompile.lref
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\MainWindow.baml
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.g.resources
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.Properties.Resources.resources
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.csproj.GenerateResource.cache
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.csproj.CoreCompileInputs.cache
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.exe
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.pdb
+C:\Users\Pauliniment\dominique\Robrigado_SortingSearch\Robrigado_SortingSearch\obj\Debug\Robrigado_SortingSearch.exe.config
